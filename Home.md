@@ -24,9 +24,9 @@ Source code is committed to the GitHub
 # Dependencies
 1. pip install requests
 2. pip install jsonpath
-3.pip install pytest
-4.pip install allure-pytest
-5.pip install configparser
+3. pip install pytest
+4. pip install allure-pytest
+5. pip install configparser
 
 # Reporting 
 Allure Reporting was used, please find the Artifacts in the folder : OpenWeatherApiTests/SampleReports/
