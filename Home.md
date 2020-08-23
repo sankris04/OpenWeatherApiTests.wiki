@@ -30,7 +30,7 @@ Allure Reporting was used, please find the Artifacts in the folder : OpenWeather
 * Execute marker based: pytest -s -m Smoke : execute all the smoke marker
 
 
-# #Reporting
+* Reporting
 To execute run the Allure server
 allure serve <json_folder_location>
 
