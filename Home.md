@@ -24,13 +24,13 @@ Source code is committed to the GitHub
 # Reporting 
 Allure Reporting was used, please find the Artifacts in the folder : OpenWeatherApiTests/SampleReports/
 
-#Executing the Project
+# Executing the Project
 * Execute all the test with reporting : pytest --alluredir Reports -s
 * Execute Negative test: pytest -s test_HappyPath.py
 * Execute marker based: pytest -s -m Smoke : execute all the smoke marker
 
 
-#Reporting
+# #Reporting
 To execute run the Allure server
 allure serve <json_folder_location>
 
