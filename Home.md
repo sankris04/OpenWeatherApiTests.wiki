@@ -31,4 +31,6 @@ Allure Reporting was used, please find the Artifacts in the folder : OpenWeather
 
 
 #Reporting
+To execute run the Allure server
+allure serve <json_folder_location>
 
