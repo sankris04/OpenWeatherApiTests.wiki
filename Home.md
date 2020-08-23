@@ -21,6 +21,13 @@ Source code is committed to the GitHub
 * Jenknis Server is used, Artifacts for the Jenkins are found in the folder OpenWeatherApiTests/JenkinsArtifacts/
 * Dependencies are added to the OpenWeatherApiTests/BatchFile/AllLibrary.bat batch file for building the project
 
+# Dependencies
+1. pip install requests
+2. pip install jsonpath
+3.pip install pytest
+4.pip install allure-pytest
+5.pip install configparser
+
 # Reporting 
 Allure Reporting was used, please find the Artifacts in the folder : OpenWeatherApiTests/SampleReports/
 
